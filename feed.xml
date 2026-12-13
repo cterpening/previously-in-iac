@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Flux 2.10.2: Check the artifact, then check the rollout</title>
-      <link>https://cterpening.github.io/previously-in-iac/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: Flux 2.10.2: Check the artifact, then check the rollout. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-iac/episodes/2026-12-10/</description>
+      <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: Flux 2.10.2: Check the artifact, then check the rollout. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/fluxcd/flux2/releases/tag/v2.10.2&quot;&gt;Flux: v2.10.2 release notes and upgrade guidance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.7&quot;&gt;Argo Helm: Argo CD chart 10.20.7 release&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:12:29 +0000</pubDate>
       <itunes:duration>00:01:43</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>What changed under your pipeline?</title>
-      <link>https://cterpening.github.io/previously-in-iac/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: HashiCorp’s hosted Terraform incident, GitLab and Azure DevOps server patches, runner tool drift, and the Azure DevOps global token deadline. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-iac/episodes/2026-12-09/</description>
+      <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: HashiCorp’s hosted Terraform incident, GitLab and Azure DevOps server patches, runner tool drift, and the Azure DevOps global token deadline. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1&quot;&gt;HashiCorp: December 9 security bulletin&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W&quot;&gt;HashiCorp: live HCP Terraform incident status&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/&quot;&gt;GitLab: December 9 self-managed patch release&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/&quot;&gt;Microsoft: December patches for Azure DevOps Server&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/actions/runner-images/releases/tag/ubuntu22/20261207.385&quot;&gt;GitHub Actions Ubuntu 22.04 runner image, build 20261207&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4&quot;&gt;Terragrunt 1.2.4: warnings for untracked file reads&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/pulumi/pulumi/releases/tag/v3.280.0&quot;&gt;Pulumi 3.280.0: state import recovery&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/pulumi/pulumi/pull/25984&quot;&gt;Pulumi: what stripping secrets from state actually does&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://devblogs.microsoft.com/devops/retirement-of-global-personal-access-tokens-in-azure-devops/&quot;&gt;Microsoft: revised global PAT retirement timeline&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-09/</guid>
       <pubDate>Wed, 09 Dec 2026 21:21:17 +0000</pubDate>
       <itunes:duration>00:03:41</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>What changed between review and deploy?</title>
-      <link>https://cterpening.github.io/previously-in-iac/episodes/2026-12-02/</link>
-      <description>December 2, 2026 coverage: Argo CD changes how selectors affect target resources. Pulumi makes draft environment changes easier to hand off for review. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-iac/episodes/2026-12-02/</description>
+      <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-02/</link>
+      <description>&lt;p&gt;December 2, 2026 coverage: Argo CD changes how selectors affect target resources. Pulumi makes draft environment changes easier to hand off for review. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-02/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/argoproj/argo-cd/releases/tag/v3.6.4&quot;&gt;Argo CD 3.6.4 release notes and breaking-change notice&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/pulumi/pulumi/releases/tag/v3.279.0&quot;&gt;Pulumi 3.279.0 release notes: environment draft output&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-02/</guid>
       <pubDate>Wed, 09 Dec 2026 21:21:17 +0000</pubDate>
       <itunes:duration>00:02:14</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>Field note: Make a Bicep snapshot fail on purpose</title>
-      <link>https://cterpening.github.io/previously-in-iac/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: A practical offline regression check for Bicep refactors, and what to leave to Azure what-if. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-iac/episodes/2026-12-08/</description>
+      <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: A practical offline regression check for Bicep refactors, and what to leave to Azure what-if. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/snapshots&quot;&gt;Microsoft Learn: Test Bicep changes with snapshots&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if&quot;&gt;Microsoft Learn: Azure Resource Manager deployment what-if&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-08/</guid>
       <pubDate>Tue, 08 Dec 2026 18:43:36 +0000</pubDate>
       <itunes:duration>00:01:44</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>Before you bump the provider</title>
-      <link>https://cterpening.github.io/previously-in-iac/episodes/2026-12-03/</link>
-      <description>December 3, 2026 coverage: An AWS provider state-ID change, AzureRM support for Machine Learning registries, and why to upgrade Terraform separately. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-iac/episodes/2026-12-03/</description>
+      <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-03/</link>
+      <description>&lt;p&gt;December 3, 2026 coverage: An AWS provider state-ID change, AzureRM support for Machine Learning registries, and why to upgrade Terraform separately. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-03/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hashicorp/terraform-provider-aws/releases/tag/v6.75.0&quot;&gt;AWS provider 6.75.0: EBS encryption-default resource ID change&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0&quot;&gt;AzureRM 5.16.0: Machine Learning registry support&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hashicorp/terraform/releases/tag/v1.17.3&quot;&gt;Terraform 1.17.3 release notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developer.hashicorp.com/terraform/language/files/dependency-lock&quot;&gt;HashiCorp: Terraform dependency lock file&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-03/</guid>
       <pubDate>Tue, 08 Dec 2026 18:43:36 +0000</pubDate>
       <itunes:duration>00:02:15</itunes:duration>
