@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>HCP Terraform recovery: review queued runs before re-enabling auto-apply</title>
+  <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-14/</link>
+  <description>&lt;p&gt;HashiCorp announced its restoration plan Monday and later confirmed hosted Terraform service was restored. Auto-apply was turned off; resume deliberately.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://iac.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://iac.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;HashiCorp security bulletin HCSEC-2026-64 - &lt;a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"&gt;https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-14/</guid>
+  <pubDate>Tue, 15 Dec 2026 08:11:07 +0000</pubDate>
+  <itunes:duration>00:01:22</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-iac/previously-in-iac-2026-12-14.mp3" length="980611" type="audio/mpeg" />
+</item>
+    <item>
       <title>Flux 2.10.2: Check the artifact, then check the rollout</title>
       <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-10/</link>
       <description>&lt;p&gt;December 10, 2026 coverage: Flux 2.10.2: Check the artifact, then check the rollout. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://iac.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/fluxcd/flux2/releases/tag/v2.10.2&quot;&gt;Flux: v2.10.2 release notes and upgrade guidance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.7&quot;&gt;Argo Helm: Argo CD chart 10.20.7 release&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
