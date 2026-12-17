@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Kubernetes 1.38 makes WebSocket streaming stable</title>
+  <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-16/</link>
+  <description>&lt;p&gt;Kubernetes 1.38 ships with changes that matter for operator access through proxies. Test the commands and configuration your teams actually use.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://iac.previouslyinpodcasts.com/episodes/2026-12-16/"&gt;https://iac.previouslyinpodcasts.com/episodes/2026-12-16/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Kubernetes 1.38 official release announcement - &lt;a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"&gt;https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-iac/episodes/2026-12-16/</guid>
+  <pubDate>Thu, 17 Dec 2026 21:24:03 +0000</pubDate>
+  <itunes:duration>00:01:17</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-iac/previously-in-iac-2026-12-16.mp3" length="922589" type="audio/mpeg" />
+</item>
+    <item>
   <title>HCP Terraform recovery: review queued runs before re-enabling auto-apply</title>
   <link>https://iac.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;HashiCorp announced its restoration plan Monday and later confirmed hosted Terraform service was restored. Auto-apply was turned off; resume deliberately.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://iac.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://iac.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;HashiCorp security bulletin HCSEC-2026-64 - &lt;a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844"&gt;https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
